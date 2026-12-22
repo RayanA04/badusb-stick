@@ -4523,6 +4523,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 49.53) (xy 128.27 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e1ac4a4-2c9d-4f2b-b03e-148efded8f83")
+	)
+	(wire
+		(pts
 			(xy 176.53 152.4) (xy 176.53 157.48)
 		)
 		(stroke
@@ -4953,6 +4963,16 @@
 	)
 	(wire
 		(pts
+			(xy 128.27 49.53) (xy 128.27 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d985b135-3d05-49eb-9bb4-5b6dad7aacb5")
+	)
+	(wire
+		(pts
 			(xy 64.77 46.99) (xy 64.77 49.53)
 		)
 		(stroke
@@ -5060,6 +5080,16 @@
 			(type default)
 		)
 		(uuid "e9ef6ea2-0f89-4254-8fa4-87011801acaa")
+	)
+	(wire
+		(pts
+			(xy 134.62 60.96) (xy 134.62 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaaee6fb-d422-4c4c-a172-8cf03b8f79da")
 	)
 	(wire
 		(pts
@@ -5386,6 +5416,84 @@
 			(project "BadUSB-Stick"
 				(path "/17ab07ee-34ea-4aa9-800f-8ee2c88c609f"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 128.27 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0cac2a78-7eb0-4837-aede-85e6c48c7985")
+		(property "Reference" "#PWR037"
+			(at 128.27 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 128.27 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 128.27 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 128.27 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 128.27 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "38ef3150-5377-4a31-845e-2d1eb5e2c1d4")
+		)
+		(instances
+			(project "BadUSB-Stick"
+				(path "/17ab07ee-34ea-4aa9-800f-8ee2c88c609f"
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -9225,7 +9333,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5.1k"
+		(property "Value" "22"
 			(at 88.9 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
