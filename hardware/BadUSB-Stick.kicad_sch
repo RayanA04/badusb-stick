@@ -1,0 +1,18 @@
+(kicad_sch
+	(version 20230121)
+	(generator "eeschema")
+	(uuid "17ab07ee-34ea-4aa9-800f-8ee2c88c609f")
+	(paper "A4")
+	(title_block
+		(title "BadUSB Stick")
+		(date "2026-12-22")
+		(rev "1.0")
+		(company "Rayan")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
