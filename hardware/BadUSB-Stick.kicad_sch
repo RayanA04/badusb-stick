@@ -4224,12 +4224,96 @@
 		(uuid "fbee2251-3a83-4c8a-8111-abdf9c461c47")
 	)
 	(no_connect
+		(at 194.31 86.36)
+		(uuid "0c40da09-2741-437e-8314-07dfc031b149")
+	)
+	(no_connect
+		(at 207.01 88.9)
+		(uuid "1c3cce05-d642-4c58-9dae-3535c174fb50")
+	)
+	(no_connect
+		(at 194.31 142.24)
+		(uuid "1e465bc6-ca7a-4adc-95e5-fbf63be7fa53")
+	)
+	(no_connect
+		(at 194.31 139.7)
+		(uuid "2b29c09d-4748-4c34-9ee9-def8c0e7adfd")
+	)
+	(no_connect
+		(at 194.31 68.58)
+		(uuid "2effbcfb-2bcf-4163-b105-fa9e70bcd3d8")
+	)
+	(no_connect
+		(at 194.31 106.68)
+		(uuid "2fbc3056-d335-4643-862a-b9039c2cc248")
+	)
+	(no_connect
+		(at 194.31 129.54)
+		(uuid "31426c39-9223-4c88-aa49-68bacf4f01cd")
+	)
+	(no_connect
+		(at 194.31 91.44)
+		(uuid "51615893-9589-46e7-931a-6ac4aa5687e2")
+	)
+	(no_connect
+		(at 194.31 132.08)
+		(uuid "6a6c4e33-db77-4a55-b4dc-af1bd7c691d2")
+	)
+	(no_connect
+		(at 194.31 109.22)
+		(uuid "6fb0e0ea-f2ae-452f-bfdd-f8e25e65fd28")
+	)
+	(no_connect
+		(at 194.31 83.82)
+		(uuid "7ac5794f-6ee7-45c0-8bae-85370b2bd28e")
+	)
+	(no_connect
+		(at 194.31 104.14)
+		(uuid "86dcfc4b-b696-4bc8-b2e8-f2bbbf08797d")
+	)
+	(no_connect
+		(at 194.31 99.06)
+		(uuid "8c0cb89e-8ffc-4904-bfdc-ff36c5482440")
+	)
+	(no_connect
 		(at 53.34 58.42)
 		(uuid "93761047-e0f9-4640-a5d9-44d0d89439f4")
 	)
 	(no_connect
+		(at 194.31 116.84)
+		(uuid "b3aa1b9a-d74c-45ea-94ea-72da3d02b479")
+	)
+	(no_connect
+		(at 194.31 137.16)
+		(uuid "bddecdec-dfeb-40f4-a94a-bfd449dba01d")
+	)
+	(no_connect
+		(at 194.31 124.46)
+		(uuid "cd2f059b-bd1a-4a95-82a6-8dbba3e4f29d")
+	)
+	(no_connect
 		(at 53.34 55.88)
 		(uuid "dfac29cd-9bd4-4133-95b3-10a3d09dcc1e")
+	)
+	(no_connect
+		(at 194.31 134.62)
+		(uuid "efa6b019-1e59-45fa-9552-6a1bfd3a70a0")
+	)
+	(no_connect
+		(at 194.31 111.76)
+		(uuid "f397ef0f-22d3-4640-8f9c-bf29b2d93950")
+	)
+	(no_connect
+		(at 194.31 114.3)
+		(uuid "fa493ae7-53c8-4b4a-bd73-371771c441bf")
+	)
+	(no_connect
+		(at 194.31 81.28)
+		(uuid "fb8fdf2e-c9c5-41ad-a7d9-fd004ed6a773")
+	)
+	(no_connect
+		(at 194.31 101.6)
+		(uuid "ffe56093-f773-425b-a3f8-3a44819acadc")
 	)
 	(wire
 		(pts
