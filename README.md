@@ -1,10 +1,10 @@
 # BadUSB Stick
 
+### [View this board on my website (3D model, schematic, layers)](https://rayana04.github.io/Website/pcbs/board.html?id=badusb-stick)
+
 A 43.6 x 22.5 mm USB-C board that shows up as a keyboard and types a stored script (HID keystroke injection), with a hardware ARM switch so it only types when you mean it to. Built around the ATmega32U4, which has USB built in.
 
 **For security testing on machines you own or have written permission to test.**
-
-Board page: https://rayana04.github.io/Website/pcbs/board.html?id=badusb-stick
 
 ![Board render](docs/images/render-angled.png)
 
